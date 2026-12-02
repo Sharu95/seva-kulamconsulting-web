@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sharu95.github.io/seva-kulamconsulting-web/sitemap.xml
