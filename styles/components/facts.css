@@ -1,0 +1,25 @@
+/* Facts: label/value table with hairlines (about and contact). */
+
+.facts {
+  border-bottom: 1px solid var(--ds-color-border-subtle);
+}
+
+.facts > div {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: var(--ds-space-5);
+  align-items: baseline;
+  padding-block: var(--ds-space-4);
+  border-top: 1px solid var(--ds-color-border-subtle);
+}
+
+.facts dt {
+  color: var(--ds-color-text-tertiary);
+  font-size: var(--ds-font-small-size);
+}
+
+.facts dd {
+  margin: 0;
+  color: var(--ds-color-text-primary);
+  font-weight: var(--ds-font-label-weight);
+}

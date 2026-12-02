@@ -1,0 +1,38 @@
+/*
+  Logo lockup: K monogram (#logo-mark, themed) + live Manrope wordmark.
+  Live text keeps the wordmark crisp and in the theme's ink; outline it once the logo is final.
+*/
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ds-space-4);
+  color: var(--ds-color-text-primary);
+}
+
+.logo__mark {
+  flex: none;
+  width: var(--ds-logo-mark);
+  height: var(--ds-logo-mark);
+}
+
+.logo__wordmark {
+  display: grid;
+  line-height: 1;
+}
+
+.logo__name {
+  font-family: var(--ds-font-display-family);
+  font-size: var(--ds-logo-name-size);
+  font-weight: var(--ds-font-display-weight);
+  letter-spacing: var(--ds-font-heading-lg-tracking);
+}
+
+.logo__descriptor {
+  margin-top: var(--ds-space-1);
+  color: var(--ds-color-text-secondary);
+  font-size: var(--ds-logo-descriptor-size);
+  font-weight: var(--ds-font-eyebrow-weight);
+  letter-spacing: var(--ds-logo-descriptor-tracking);
+  text-transform: uppercase;
+}

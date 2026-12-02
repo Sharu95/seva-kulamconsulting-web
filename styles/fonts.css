@@ -1,0 +1,18 @@
+/* Self-hosted variable font (OFL-1.1, via Fontsource). Latin subset covers æ ø å. */
+@font-face {
+  font-family: "Manrope";
+  src: url("../fonts/manrope-latin-wght.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Metric-adjusted fallback to reduce layout shift while the font loads (approximate values). */
+@font-face {
+  font-family: "Manrope Fallback";
+  src: local("Arial");
+  size-adjust: 104%;
+  ascent-override: 103%;
+  descent-override: 29%;
+  line-gap-override: 0%;
+}

@@ -1,0 +1,21 @@
+/*
+  Ripple: the brand motif. "Kulam" is a pond; a drop (the logo's spark dot) lands and rings spread.
+  Static by default. The hero animates it (sections/hero.css).
+*/
+
+.ripple {
+  overflow: visible;
+}
+
+.ripple__ring {
+  fill: none;
+  stroke: var(--ds-color-accent-default);
+  /* viewBox units: scales with the motif (no non-scaling-stroke, it breaks pathLength dashing). */
+  stroke-width: 1;
+  /* Outer rings fade, like a ripple losing energy. */
+  opacity: calc(1 - var(--r, 0) * 0.17);
+}
+
+.ripple__drop {
+  fill: var(--ds-color-highlight-default);
+}

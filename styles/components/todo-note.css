@@ -1,0 +1,23 @@
+/*
+  Todo note: a visible reminder for content that is still missing (for example the e-mail address).
+  Search the pages for data-todo to find every place. Must be gone before launch.
+*/
+
+.todo-note {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ds-space-3);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  border: 1px dashed var(--ds-color-warning-default);
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-color-warning-subtle);
+  color: var(--ds-color-warning-default);
+  font-size: var(--ds-font-small-size);
+  font-weight: 600;
+  line-height: var(--ds-font-small-line-height);
+}
+
+.todo-note .icon {
+  width: var(--ds-icon-size-sm);
+  height: var(--ds-icon-size-sm);
+}
