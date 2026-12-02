@@ -1,0 +1,161 @@
+/*
+  Chapter: an editorial section. A rail (large light number + label) beside the body.
+  On wide screens the rail sticks while the body scrolls. Each chapter opens with a hairline
+  that draws left to right as it scrolls into view. Padding sits on top only, so the rule
+  belongs to its own chapter.
+*/
+
+.chapter {
+  padding-top: var(--ds-space-section-mobile);
+}
+
+.chapter:last-child {
+  padding-bottom: var(--ds-space-section-mobile);
+}
+
+.chapter__inner {
+  position: relative;
+  display: grid;
+  gap: var(--ds-space-7);
+  padding-top: var(--ds-space-9);
+}
+
+.chapter__inner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: var(--ds-space-gutter);
+  right: var(--ds-space-gutter);
+  height: 1px;
+  background: var(--ds-color-border-default);
+  transform-origin: left center;
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .chapter__inner::before {
+      animation: rule-draw linear both;
+      animation-timeline: view();
+      animation-range: entry 10% entry 70%;
+    }
+  }
+}
+
+@keyframes rule-draw {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.chapter__rail {
+  display: flex;
+  align-items: baseline;
+  gap: var(--ds-space-5);
+}
+
+.chapter__num {
+  color: var(--ds-color-accent-default);
+  font-family: var(--ds-font-numeral-family);
+  font-size: var(--ds-font-heading-lg-size);
+  font-weight: var(--ds-font-numeral-weight);
+  line-height: var(--ds-font-numeral-line-height);
+  letter-spacing: var(--ds-font-numeral-tracking);
+}
+
+.chapter--secondary .chapter__num,
+.chapter--secondary .t-eyebrow {
+  color: var(--ds-color-secondary-text);
+}
+
+.chapter__body {
+  display: grid;
+  gap: var(--ds-space-stack-md);
+  min-width: 0;
+}
+
+.chapter__body > .t-lead {
+  max-width: var(--ds-size-prose);
+}
+
+@media (min-width: 768px) {
+  .chapter {
+    padding-top: var(--ds-space-section-default);
+  }
+
+  .chapter:last-child {
+    padding-bottom: var(--ds-space-section-default);
+  }
+}
+
+@media (min-width: 960px) {
+  .chapter__inner {
+    grid-template-columns: var(--ds-size-rail) minmax(0, 1fr);
+    gap: var(--ds-space-11);
+  }
+
+  .chapter__rail {
+    position: sticky;
+    top: calc(var(--header-total) + var(--ds-space-7));
+    align-self: start;
+    flex-direction: column;
+    gap: var(--ds-space-5);
+  }
+
+  .chapter__num {
+    font-size: var(--ds-font-numeral-size);
+  }
+}
+
+/* ---------- Rows: numbered service list with hairlines, no cards ---------- */
+
+.rows {
+  margin-top: var(--ds-space-5);
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--ds-color-border-subtle);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--ds-space-3) var(--ds-space-5);
+  padding-block: var(--ds-space-7);
+  border-top: 1px solid var(--ds-color-border-subtle);
+}
+
+.row__num {
+  grid-row: span 2;
+  padding-top: var(--ds-space-1);
+}
+
+.row__title {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-3);
+}
+
+.row__title .icon {
+  width: var(--ds-icon-size-md);
+  height: var(--ds-icon-size-md);
+  color: var(--ds-color-accent-default);
+}
+
+.chapter--secondary .row__title .icon {
+  color: var(--ds-color-secondary-text);
+}
+
+.row__text {
+  color: var(--ds-color-text-secondary);
+}
+
+@media (min-width: 768px) {
+  .row {
+    grid-template-columns: var(--ds-space-10) minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: baseline;
+    gap: var(--ds-space-7);
+  }
+
+  .row__num {
+    grid-row: auto;
+  }
+}

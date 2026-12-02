@@ -1,0 +1,60 @@
+/* Statement: one large sentence between chapters, with a small static ripple. */
+
+.statement {
+  /* Chapters carry top padding only; this gives the chapter above its bottom space. */
+  margin-top: var(--ds-space-section-mobile);
+  padding-block: var(--ds-space-12);
+  background: var(--ds-color-surface-sunken);
+}
+
+.statement__inner {
+  display: grid;
+  gap: var(--ds-space-7);
+  align-items: center;
+}
+
+.statement__ripple {
+  width: var(--ds-space-14);
+  height: auto;
+}
+
+.statement__text {
+  max-width: 22em;
+  font-family: var(--ds-font-statement-family);
+  font-size: var(--ds-font-heading-md-size);
+  font-weight: var(--ds-font-statement-weight);
+  line-height: var(--ds-font-statement-line-height);
+  letter-spacing: var(--ds-font-statement-tracking);
+  text-wrap: balance;
+}
+
+.statement__text em {
+  font-style: normal;
+  color: var(--ds-color-accent-text);
+}
+
+@media (min-width: 768px) {
+  .statement {
+    margin-top: var(--ds-space-section-default);
+  }
+}
+
+@media (min-width: 960px) {
+  .statement {
+    padding-block: var(--ds-space-14);
+  }
+
+  .statement__inner {
+    grid-template-columns: var(--ds-size-rail) minmax(0, 1fr);
+    gap: var(--ds-space-11);
+  }
+
+  .statement__ripple {
+    justify-self: center;
+    width: 100%;
+  }
+
+  .statement__text {
+    font-size: var(--ds-font-statement-size);
+  }
+}

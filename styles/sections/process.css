@@ -1,0 +1,37 @@
+/* Process: four step cards in the chapter body. Each starts with a ripple node; the last is the goal (spark). */
+
+.process {
+  display: grid;
+  gap: var(--ds-space-5);
+  margin-top: var(--ds-space-5);
+  padding: 0;
+  list-style: none;
+}
+
+.process__marker {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ds-space-4);
+  margin-bottom: var(--ds-space-3);
+  text-transform: uppercase;
+}
+
+/* A dot with one soft ring: the ripple motif at its smallest. */
+.process__node {
+  width: var(--ds-space-4);
+  height: var(--ds-space-4);
+  border-radius: var(--ds-radius-full);
+  background: var(--ds-color-accent-default);
+  box-shadow: 0 0 0 var(--ds-space-2) var(--ds-color-accent-subtle);
+}
+
+.process__node--goal {
+  background: var(--ds-color-highlight-default);
+  box-shadow: 0 0 0 var(--ds-space-2) var(--ds-color-highlight-subtle);
+}
+
+@media (min-width: 640px) {
+  .process {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

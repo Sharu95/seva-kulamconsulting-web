@@ -1,0 +1,222 @@
+/*
+  Hero (editorial): kicker line, oversized headline, lead + actions, table of contents.
+  The ripple motif sits behind the headline on the right. The drop falls, the rings draw outward
+  once, then breathe very slowly (the only looping motion).
+  Pointer tilt (js/hero.js) sets --px/--py in -1..1 on .hero__visual; each layer moves by its --depth.
+*/
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  /* Extends up behind the transparent resting header (no seam). */
+  margin-top: calc(-1 * var(--header-total));
+  padding-block: calc(var(--ds-space-11) + var(--header-total)) var(--ds-space-9);
+}
+
+.hero__inner {
+  display: grid;
+}
+
+.hero__kicker {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--ds-space-5);
+  padding-bottom: var(--ds-space-5);
+  margin-bottom: var(--ds-space-10);
+  border-bottom: 1px solid var(--ds-color-border-default);
+  color: var(--ds-color-text-secondary);
+  font-size: var(--ds-font-eyebrow-size);
+  font-weight: var(--ds-font-eyebrow-weight);
+  letter-spacing: var(--ds-font-eyebrow-tracking);
+  text-transform: uppercase;
+}
+
+.hero__title {
+  max-width: 11em;
+  font-family: var(--ds-font-display-mobile-family);
+  font-size: var(--ds-font-display-mobile-size);
+  font-weight: var(--ds-font-display-mobile-weight);
+  line-height: var(--ds-font-display-mobile-line-height);
+  letter-spacing: var(--ds-font-display-mobile-tracking);
+}
+
+.hero__foot {
+  display: grid;
+  gap: var(--ds-space-7);
+  margin-top: var(--ds-space-9);
+}
+
+.hero__foot .t-lead {
+  max-width: 34rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-space-4);
+}
+
+/* ---------- Ripple motif ---------- */
+
+.hero__visual {
+  --px: 0;
+  --py: 0;
+  position: absolute;
+  z-index: -1;
+  top: calc(var(--header-total) + var(--ds-space-9));
+  right: -35%;
+  width: 115%;
+  max-width: 760px;
+  aspect-ratio: 400 / 320;
+  opacity: 0.55;
+  pointer-events: none;
+  /* Below the wide layout the motif sits behind the text: fade it out before the lead and buttons. */
+  mask-image: linear-gradient(to bottom, black 35%, transparent 75%);
+}
+
+.hero__layer {
+  position: absolute;
+  inset: 0;
+  transform: translate3d(calc(var(--px) * var(--depth) * 6px), calc(var(--py) * var(--depth) * 6px), 0);
+  transition: transform var(--ds-duration-deliberate) var(--ds-easing-enter);
+}
+
+.hero__layer .ripple {
+  width: 100%;
+  height: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero .ripple__drop {
+    animation: ripple-drop var(--ds-duration-slow) var(--ds-easing-exit) var(--ds-duration-quick) both;
+  }
+
+  .hero .ripple__ring {
+    stroke-dasharray: 1;
+    animation: ripple-draw var(--ds-duration-draw) var(--ds-easing-enter) both;
+    animation-delay: calc(var(--ds-duration-deliberate) + var(--r) * var(--ds-motion-stagger-group));
+  }
+
+  /* Breathes after the rings have drawn. On the outer <svg>, so it stays on the compositor. */
+  .hero__rings {
+    animation: ripple-breathe var(--ds-duration-ambient) var(--ds-easing-in-out) calc(var(--ds-duration-deliberate) + var(--ds-duration-draw)) infinite alternate;
+  }
+}
+
+@keyframes ripple-drop {
+  from {
+    opacity: 0;
+    transform: translateY(calc(-3 * var(--ds-motion-distance-lg)));
+  }
+}
+
+@keyframes ripple-draw {
+  from {
+    stroke-dashoffset: 1;
+    opacity: 0;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes ripple-breathe {
+  to {
+    transform: scale(1.05);
+  }
+}
+
+/* ---------- Table of contents ---------- */
+
+.contents {
+  margin-top: var(--ds-space-12);
+}
+
+.contents ol {
+  display: grid;
+  padding: 0;
+  list-style: none;
+}
+
+.contents a {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: var(--ds-space-4);
+  min-height: var(--ds-size-hit-target);
+  padding-block: var(--ds-space-4);
+  border-top: 1px solid var(--ds-color-border-subtle);
+  color: var(--ds-color-text-primary);
+  font-size: var(--ds-font-label-size);
+  font-weight: var(--ds-font-label-weight);
+  text-decoration: none;
+}
+
+.contents__num {
+  color: var(--ds-color-text-tertiary);
+}
+
+/* Accent rule that grows over the hairline on hover. */
+.contents a::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--ds-color-accent-default);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--ds-motion-spring-smooth-duration) var(--ds-motion-spring-smooth);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .contents a:hover {
+    color: var(--ds-color-accent-text);
+  }
+
+  .contents a:hover::before {
+    transform: scaleX(1);
+  }
+}
+
+@media (min-width: 768px) {
+  .hero__visual {
+    right: -12%;
+    width: 75%;
+    opacity: 0.35;
+  }
+
+  .contents ol {
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    column-gap: var(--ds-space-5);
+  }
+}
+
+@media (min-width: 960px) {
+  .hero {
+    padding-block: calc(var(--ds-space-12) + var(--header-total)) var(--ds-space-11);
+  }
+
+  .hero__title {
+    font-family: var(--ds-font-display-xl-family);
+    font-size: var(--ds-font-display-xl-size);
+    font-weight: var(--ds-font-display-xl-weight);
+    line-height: var(--ds-font-display-xl-line-height);
+    letter-spacing: var(--ds-font-display-xl-tracking);
+  }
+
+  .hero__foot {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: var(--ds-space-11);
+  }
+
+  .hero__visual {
+    right: -4%;
+    width: 58%;
+    opacity: 1;
+    mask-image: none;
+  }
+}

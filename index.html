@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kulam Consulting – bedriftsrådgivning og administrativ rådgivning i Oslo og Bærum</title>
+    <meta
+      name="description"
+      content="Kulam Consulting gir bedriftsrådgivning og administrativ rådgivning til små og mellomstore bedrifter i Oslo og Bærum. Strategi, organisering, rutiner og digitale verktøy. Uforpliktende første samtale."
+    />
+    <meta name="theme-color" content="#fcfaf5" />
+    <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <!-- TODO: switch these URLs to the own domain once it is set up (also sitemap.xml and robots.txt). -->
+    <link rel="canonical" href="https://sharu95.github.io/seva-kulamconsulting-web/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kulam Consulting" />
+    <meta property="og:url" content="https://sharu95.github.io/seva-kulamconsulting-web/" />
+    <meta property="og:locale" content="nb_NO" />
+    <meta property="og:title" content="Kulam Consulting – bedriftsrådgivning og administrativ rådgivning" />
+    <meta property="og:description" content="Rådgivning som gir bedriften retning. Oslo og Bærum. Ta kontakt for en uforpliktende samtale." />
+    <meta property="og:image" content="https://sharu95.github.io/seva-kulamconsulting-web/assets/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Kulam Consulting – Rådgivning som gir bedriften retning. Oslo og Bærum." />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preload" href="fonts/manrope-latin-wght.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      document.documentElement.classList.add("js-reveal");
+      // Temporary theme switch: apply ?theme= or the saved choice before first paint.
+      try {
+        const theme = new URLSearchParams(location.search).get("theme") || localStorage.getItem("kulam-theme");
+        if (theme === "earthy") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="styles/main.css" />
+
+    <!-- TODO: add "email" once the address exists. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "@id": "https://sharu95.github.io/seva-kulamconsulting-web/#organization",
+        "name": "Kulam Consulting",
+        "legalName": "Kulam Consulting Sarusan Kulam",
+        "url": "https://sharu95.github.io/seva-kulamconsulting-web/",
+        "logo": "https://sharu95.github.io/seva-kulamconsulting-web/assets/apple-touch-icon.png",
+        "image": "https://sharu95.github.io/seva-kulamconsulting-web/assets/og-image.png",
+        "description": "Bedriftsrådgivning og administrativ rådgivning for små og mellomstore bedrifter.",
+        "taxID": "938889805",
+        "founder": { "@type": "Person", "name": "Sarusan Kulam" },
+        "telephone": "+47 917 73 021",
+        "address": { "@type": "PostalAddress", "addressLocality": "Oslo", "addressCountry": "NO" },
+        "areaServed": [
+          { "@type": "City", "name": "Oslo" },
+          { "@type": "AdministrativeArea", "name": "Bærum" }
+        ]
+      }
+    </script>
+    <script src="js/header.js" defer></script>
+    <script src="js/reveal.js" defer></script>
+    <script src="js/nav.js" defer></script>
+    <script src="js/hero.js" defer></script>
+    <script src="js/theme.js" defer></script>
+  </head>
+  <body>
+    <!-- icons:start -->
+    <svg class="icon-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4M12 17h.01"/></symbol>
+      <symbol id="arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/></symbol>
+      <symbol id="contrast" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20z" style="fill: currentColor"/></symbol>
+      <symbol id="folder" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol>
+      <symbol id="layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></symbol>
+      <symbol id="lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></symbol>
+      <symbol id="list-checks" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8M13 12h8M13 18h8"/></symbol>
+      <symbol id="logo-mark" viewBox="0 0 48 48"><rect width="48" height="48" rx="13" style="fill: var(--ds-color-logo-tile)"/><g style="fill: none; stroke: var(--ds-color-logo-ink); stroke-width: 5.5; stroke-linecap: round; stroke-linejoin: round"><path d="M16 12.5v23"/><path d="M16 27.5 27.5 15.5"/><path d="M23.2 22.6 32 35.5"/></g><circle cx="33.5" cy="11.5" r="3" style="fill: var(--ds-color-logo-spark)"/></symbol>
+      <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+      <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+      <symbol id="message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+      <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+      <symbol id="shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></symbol>
+      <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+      <symbol id="trending" viewBox="0 0 24 24"><path d="M22 7 13.5 15.5l-5-5L2 17"/><path d="M16 7h6v6"/></symbol>
+      <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+      <symbol id="users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="workflow" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect x="13" y="13" width="8" height="8" rx="2"/></symbol>
+    </svg>
+    <!-- icons:end -->
+    <a class="skip-link" href="#innhold">Hopp til innhold</a>
+
+    <header class="site-header">
+      <div class="site-header__bar">
+        <a class="site-header__logo logo" href="./" aria-label="Kulam Consulting, til forsiden">
+          <svg class="logo__mark" aria-hidden="true"><use href="#logo-mark" /></svg>
+          <span class="logo__wordmark" aria-hidden="true">
+            <span class="logo__name">Kulam</span>
+            <span class="logo__descriptor">Consulting</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Hovedmeny">
+          <ul>
+            <li><a href="#bedriftsradgivning">Bedriftsrådgivning</a></li>
+            <li><a href="#administrativ-radgivning">Administrativ rådgivning</a></li>
+            <li><a href="#om">Om</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </nav>
+        <a class="button button--primary button--sm site-header__cta" href="#kontakt">Ta kontakt</a>
+
+        <details class="mobile-nav">
+          <summary aria-label="Meny">
+            <svg class="icon icon-menu" aria-hidden="true"><use href="#menu" /></svg>
+            <svg class="icon icon-close" aria-hidden="true"><use href="#close" /></svg>
+          </summary>
+          <nav class="mobile-nav__panel" aria-label="Meny">
+            <ul>
+              <li><a href="#bedriftsradgivning"><svg class="icon" aria-hidden="true"><use href="#target" /></svg>Bedriftsrådgivning</a></li>
+              <li><a href="#administrativ-radgivning"><svg class="icon" aria-hidden="true"><use href="#list-checks" /></svg>Administrativ rådgivning</a></li>
+              <li><a href="#om"><svg class="icon" aria-hidden="true"><use href="#user" /></svg>Om</a></li>
+              <li><a href="#kontakt"><svg class="icon" aria-hidden="true"><use href="#message" /></svg>Kontakt</a></li>
+            </ul>
+            <a class="button button--primary button--block" href="tel:+4791773021">
+              <svg class="icon" aria-hidden="true"><use href="#phone" /></svg>
+              Ring 917&nbsp;73&nbsp;021
+            </a>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="innhold">
+      <!-- Hero: editorial headline over the ripple motif ("kulam" is a pond), table of contents below. -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__layer" style="--depth: 1">
+            <svg class="ripple hero__rings" viewBox="0 0 400 320">
+              <g>
+                <ellipse class="ripple__ring" cx="200" cy="210" rx="36" ry="13" pathLength="1" style="--r: 0" />
+                <ellipse class="ripple__ring" cx="200" cy="210" rx="76" ry="27" pathLength="1" style="--r: 1" />
+                <ellipse class="ripple__ring" cx="200" cy="210" rx="116" ry="42" pathLength="1" style="--r: 2" />
+                <ellipse class="ripple__ring" cx="200" cy="210" rx="156" ry="56" pathLength="1" style="--r: 3" />
+                <ellipse class="ripple__ring" cx="200" cy="210" rx="196" ry="71" pathLength="1" style="--r: 4" />
+              </g>
+            </svg>
+          </div>
+          <div class="hero__layer" style="--depth: 2.4">
+            <svg class="ripple" viewBox="0 0 400 320">
+              <circle class="ripple__drop" cx="200" cy="120" r="9" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="container hero__inner">
+          <p class="hero__kicker enter" style="--i: 0">
+            <span>Kulam Consulting</span>
+            <span>Oslo · Bærum</span>
+          </p>
+          <h1 id="hero-title" class="hero__title" data-reveal="chars">Rådgivning som gir bedriften retning</h1>
+          <div class="hero__foot">
+            <p class="t-lead enter" style="--i: 2">
+              Kulam Consulting hjelper små og mellomstore bedrifter å ta gode valg, rydde i rutinene og få hverdagen til å
+              gå lettere. Du snakker direkte med rådgiveren som gjør jobben.
+            </p>
+            <div class="hero__actions enter" style="--i: 3">
+              <a class="button button--primary" href="#kontakt">
+                Ta kontakt
+                <svg class="icon" aria-hidden="true"><use href="#arrow-right" /></svg>
+              </a>
+              <a class="button button--secondary" href="tel:+4791773021">
+                <svg class="icon" aria-hidden="true"><use href="#phone" /></svg>
+                917&nbsp;73&nbsp;021
+              </a>
+            </div>
+          </div>
+
+          <nav class="contents enter" style="--i: 4" aria-label="Innhold på siden">
+            <ol>
+              <li><a href="#bedriftsradgivning"><span class="contents__num t-index">01</span>Bedriftsrådgivning</a></li>
+              <li><a href="#administrativ-radgivning"><span class="contents__num t-index">02</span>Administrativ rådgivning</a></li>
+              <li><a href="#slik-jobber-vi"><span class="contents__num t-index">03</span>Slik jobber vi</a></li>
+              <li><a href="#om"><span class="contents__num t-index">04</span>Om</a></li>
+              <li><a href="#kontakt"><span class="contents__num t-index">05</span>Kontakt</a></li>
+            </ol>
+          </nav>
+        </div>
+      </section>
+
+      <!-- 01 Bedriftsrådgivning -->
+      <section id="bedriftsradgivning" class="chapter" aria-labelledby="bedrift-title">
+        <div class="container chapter__inner">
+          <header class="chapter__rail" data-reveal-group>
+            <p class="chapter__num t-tabular">01</p>
+            <p class="t-eyebrow"><svg class="icon" aria-hidden="true"><use href="#target" /></svg>Bedriftsrådgivning</p>
+          </header>
+          <div class="chapter__body">
+            <h2 id="bedrift-title" class="t-heading-lg" data-reveal="chars">Klarere retning for bedriften</h2>
+            <p class="t-lead" data-reveal="up">
+              Vi ser på hvor bedriften står i dag, hva som bremser den og hva som bør komme først. Du får konkrete råd som
+              lar seg gjennomføre.
+            </p>
+            <ol class="rows" data-reveal-group>
+              <li class="row">
+                <span class="row__num t-index">1.1</span>
+                <h3 class="row__title t-heading-sm"><svg class="icon" aria-hidden="true"><use href="#trending" /></svg>Strategi og mål</h3>
+                <p class="row__text">Tydelige mål og en realistisk plan for å nå dem, tilpasset bedriftens størrelse og ressurser.</p>
+              </li>
+              <li class="row">
+                <span class="row__num t-index">1.2</span>
+                <h3 class="row__title t-heading-sm"><svg class="icon" aria-hidden="true"><use href="#lightbulb" /></svg>Forretningsutvikling</h3>
+                <p class="row__text">Vurder nye tjenester, kundegrupper eller samarbeid før du bruker tid og penger på dem.</p>
+              </li>
+              <li class="row">
+                <span class="row__num t-index">1.3</span>
+                <h3 class="row__title t-heading-sm"><svg class="icon" aria-hidden="true"><use href="#users" /></svg>Organisering</h3>
+                <p class="row__text">Roller, ansvar og arbeidsdeling som passer bedriften, enten dere er to eller tjue.</p>
+              </li>
+              <li class="row">
+                <span class="row__num t-index">1.4</span>
+                <h3 class="row__title t-heading-sm"><svg class="icon" aria-hidden="true"><use href="#compass" /></svg>Beslutningsstøtte</h3>
+                <p class="row__text">En nøytral sparringspartner når viktige valg skal tas, med alternativene og konsekvensene lagt fram.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 Administrativ rådgivning -->
+      <section id="administrativ-radgivning" class="chapter chapter--secondary" aria-labelledby="admin-title">
+        <div class="container chapter__inner">
+          <header class="chapter__rail" data-reveal-group>
+            <p class="chapter__num t-tabular">02</p>
+            <p class="t-eyebrow"><svg class="icon" aria-hidden="true"><use href="#list-checks" /></svg>Administrativ rådgivning</p>
+          </header>
+          <div class="chapter__body">
+            <h2 id="admin-title" class="t-heading-lg" data-reveal="chars">Mindre administrasjon, mer tid til kjernen</h2>
+            <p class="t-lead" data-reveal="up">
+              Gode rutiner og riktige verktøy frigjør tid. Vi hjelper deg å forenkle det administrative, så det fungerer i
+              hverdagen.
+            </p>
+            <ol class="rows" data-reveal-group>
+              <li class="row">
+                <span class="row__num t-index">2.1</span>
+                <h3 class="row__title t-heading-sm"><svg class="icon" aria-hidden="true"><use href="#workflow" /></svg>Rutiner og prosesser</h3>
+                <p class="row__text">Kartlegg og forenkle arbeidsflyten, og få rutinene beskrevet, så alle gjør ting på samme måte.</p>
+              </li>
+              <li class="row">
+                <span class="row__num t-index">2.2</span>
+                <h3 class="row__title t-heading-sm"><svg class="icon" aria-hidden="true"><use href="#layers" /></svg>Digitale verktøy</h3>
+                <p class="row__text">Hjelp til å velge og ta i bruk systemer for oppgaver, dokumenter og samarbeid, uten unødvendig kompleksitet.</p>
+              </li>
+              <li class="row">
+                <span class="row__num t-index">2.3</span>
+                <h3 class="row__title t-heading-sm"><svg class="icon" aria-hidden="true"><use href="#folder" /></svg>Dokumentasjon og orden</h3>
+                <p class="row__text">Struktur på dokumenter, maler og informasjon, så det er lett å finne fram og lett å overlate til andre.</p>
+              </li>
+              <li class="row">
+                <span class="row__num t-index">2.4</span>
+                <h3 class="row__title t-heading-sm"><svg class="icon" aria-hidden="true"><use href="#clock" /></svg>Prosjekt- og driftsstøtte</h3>
+                <p class="row__text">Ekstra kapasitet i travle perioder, eller hjelp til å få et internt prosjekt i mål.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 Process -->
+      <section id="slik-jobber-vi" class="chapter" aria-labelledby="prosess-title">
+        <div class="container chapter__inner">
+          <header class="chapter__rail" data-reveal-group>
+            <p class="chapter__num t-tabular">03</p>
+            <p class="t-eyebrow"><svg class="icon" aria-hidden="true"><use href="#route" /></svg>Slik jobber vi</p>
+          </header>
+          <div class="chapter__body">
+            <h2 id="prosess-title" class="t-heading-lg" data-reveal="chars">Fra første prat til varig endring</h2>
+            <ol class="process" data-reveal-group>
+              <li class="card card--interactive">
+                <span class="process__marker t-index"><span class="process__node" aria-hidden="true"></span>Steg 1</span>
+                <h3 class="t-heading-sm">Ta kontakt</h3>
+                <p>Ring eller send en melding, og fortell kort hva du ønsker hjelp med.</p>
+              </li>
+              <li class="card card--interactive">
+                <span class="process__marker t-index"><span class="process__node" aria-hidden="true"></span>Steg 2</span>
+                <h3 class="t-heading-sm">Uforpliktende samtale</h3>
+                <p>Vi går gjennom situasjonen sammen og blir enige om hva som er viktigst.</p>
+              </li>
+              <li class="card card--interactive">
+                <span class="process__marker t-index"><span class="process__node" aria-hidden="true"></span>Steg 3</span>
+                <h3 class="t-heading-sm">Forslag og avtale</h3>
+                <p>Du får et tydelig forslag med omfang, tidsplan og pris, uten overraskelser.</p>
+              </li>
+              <li class="card card--interactive">
+                <span class="process__marker t-index"><span class="process__node process__node--goal" aria-hidden="true"></span>Steg 4</span>
+                <h3 class="t-heading-sm">Gjennomføring</h3>
+                <p>Vi gjør jobben sammen med deg og følger opp til endringene sitter.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Statement: the working principle in one sentence. -->
+      <section class="statement" aria-label="Prinsipp">
+        <div class="container statement__inner">
+          <svg class="ripple statement__ripple" viewBox="0 0 400 320" aria-hidden="true">
+            <ellipse class="ripple__ring" cx="200" cy="210" rx="36" ry="13" style="--r: 0" />
+            <ellipse class="ripple__ring" cx="200" cy="210" rx="76" ry="27" style="--r: 1" />
+            <ellipse class="ripple__ring" cx="200" cy="210" rx="116" ry="42" style="--r: 2" />
+            <circle class="ripple__drop" cx="200" cy="140" r="9" />
+          </svg>
+          <p class="statement__text" data-reveal="up">
+            Gode råd skal være <em>enkle å forstå</em> og <em>mulige å gjennomføre</em>.
+          </p>
+        </div>
+      </section>
+
+      <!-- 04 About -->
+      <section id="om" class="chapter" aria-labelledby="om-title">
+        <div class="container chapter__inner">
+          <header class="chapter__rail" data-reveal-group>
+            <p class="chapter__num t-tabular">04</p>
+            <p class="t-eyebrow"><svg class="icon" aria-hidden="true"><use href="#user" /></svg>Om Kulam Consulting</p>
+          </header>
+          <div class="chapter__body">
+            <h2 id="om-title" class="t-heading-lg" data-reveal="chars">Personlige råd, direkte fra rådgiveren</h2>
+            <div class="about" data-reveal-group>
+              <div class="about__text">
+                <p>
+                  Kulam Consulting er et enkeltpersonforetak drevet av Sarusan Kulam. Vi holder til i Oslo og Bærum og
+                  gir bedrifter råd om strategi, organisering og administrasjon.
+                </p>
+                <p>
+                  Når du tar kontakt, snakker du med den som gjør jobben. Det gir korte beslutningsveier, god kontinuitet
+                  og råd som er tilpasset nettopp din bedrift.
+                </p>
+              </div>
+              <dl class="facts">
+                <div><dt>Innehaver</dt><dd>Sarusan Kulam</dd></div>
+                <div><dt>Organisasjonsform</dt><dd>Enkeltpersonforetak</dd></div>
+                <div><dt>Org.nr.</dt><dd class="t-tabular">938&nbsp;889&nbsp;805</dd></div>
+                <div><dt>Område</dt><dd>Oslo og Bærum</dd></div>
+                <div><dt>Møter</dt><dd>Fysisk eller digitalt</dd></div>
+              </dl>
+            </div>
+
+            <ul class="principles" data-reveal-group>
+              <li class="card card--interactive">
+                <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#user" /></svg></span>
+                <h3 class="t-heading-sm">Én rådgiver hele veien</h3>
+                <p>Samme person fra første samtale til oppfølgingen.</p>
+              </li>
+              <li class="card card--interactive">
+                <span class="icon-badge icon-badge--warm"><svg class="icon" aria-hidden="true"><use href="#message" /></svg></span>
+                <h3 class="t-heading-sm">Klart språk</h3>
+                <p>Råd uten unødvendig fagsjargong, så det er lett å handle på dem.</p>
+              </li>
+              <li class="card card--interactive">
+                <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#target" /></svg></span>
+                <h3 class="t-heading-sm">Råd som lar seg gjennomføre</h3>
+                <p>Tiltak tilpasset bedriftens tid, budsjett og folk.</p>
+              </li>
+              <li class="card card--interactive">
+                <span class="icon-badge icon-badge--warm"><svg class="icon" aria-hidden="true"><use href="#check" /></svg></span>
+                <h3 class="t-heading-sm">Uforpliktende start</h3>
+                <p>Den første samtalen er uforpliktende.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 Contact -->
+      <section id="kontakt" class="chapter" aria-labelledby="kontakt-title">
+        <div class="container chapter__inner">
+          <header class="chapter__rail" data-reveal-group>
+            <p class="chapter__num t-tabular">05</p>
+            <p class="t-eyebrow"><svg class="icon" aria-hidden="true"><use href="#message" /></svg>Kontakt</p>
+          </header>
+          <div class="chapter__body">
+            <h2 id="kontakt-title" class="t-heading-lg" data-reveal="chars">La oss ta en prat</h2>
+            <p class="t-lead" data-reveal="up">
+              Fortell kort hva du trenger hjelp med, så tar vi en uforpliktende samtale om hvordan Kulam Consulting kan
+              bidra.
+            </p>
+            <div class="contact" data-reveal-group>
+              <a class="contact__phone t-tabular" href="tel:+4791773021">
+                <span class="contact__phone-label t-index">Ring Sarusan</span>
+                <span class="contact__phone-number">917&nbsp;73&nbsp;021<svg class="icon" aria-hidden="true"><use href="#arrow-right" /></svg></span>
+              </a>
+              <dl class="facts">
+                <div>
+                  <dt>E-post</dt>
+                  <dd><span class="todo-note" data-todo="email"><svg class="icon" aria-hidden="true"><use href="#alert" /></svg>TODO: legg inn e-postadresse og «Send e-post»-lenke</span></dd>
+                </div>
+                <div><dt>Område</dt><dd>Oslo og Bærum, fysisk eller digitalt</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <span class="site-footer__logo logo">
+              <svg class="logo__mark" aria-hidden="true"><use href="#logo-mark" /></svg>
+              <span class="logo__wordmark">
+                <span class="logo__name">Kulam</span>
+                <span class="logo__descriptor">Consulting</span>
+              </span>
+            </span>
+            <p>Bedriftsrådgivning og administrativ rådgivning i Oslo og Bærum.</p>
+            <p class="site-footer__company">
+              Enkeltpersonforetak · Innehaver Sarusan Kulam ·
+              <span class="t-tabular">Org.nr. 938&nbsp;889&nbsp;805</span>
+            </p>
+          </div>
+          <div>
+            <h2>Kontakt</h2>
+            <ul class="site-footer__links">
+              <li><svg class="icon" aria-hidden="true"><use href="#phone" /></svg><a class="t-tabular" href="tel:+4791773021">917&nbsp;73&nbsp;021</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#mail" /></svg><span class="todo-note" data-todo="email">TODO: e-post</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#pin" /></svg><span>Oslo og Bærum</span></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Snarveier</h2>
+            <ul class="site-footer__links">
+              <li><svg class="icon" aria-hidden="true"><use href="#target" /></svg><a href="#bedriftsradgivning">Bedriftsrådgivning</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#list-checks" /></svg><a href="#administrativ-radgivning">Administrativ rådgivning</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#user" /></svg><a href="#om">Om</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#shield" /></svg><a href="personvern.html">Personvern</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__legal">
+          <span>© 2026 Kulam Consulting</span>
+          <a href="personvern.html">Personvern</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Temporary: brand theme comparison. Remove with js/theme.js and styles/components/theme-switch.css. -->
+    <div class="theme-switch" role="group" aria-label="Fargetema (midlertidig)" data-theme-switch>
+      <svg class="icon" aria-hidden="true"><use href="#contrast" /></svg>
+      <button type="button" data-theme-option="premium" aria-pressed="true">Dyp</button>
+      <button type="button" data-theme-option="earthy" aria-pressed="false">Jordnær</button>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+/* About: text beside a facts table, then the principles as small lifting cards. */
+
+.about {
+  display: grid;
+  gap: var(--ds-space-9);
+  margin-top: var(--ds-space-3);
+}
+
+.about__text {
+  display: grid;
+  gap: var(--ds-space-5);
+  align-content: start;
+  color: var(--ds-color-text-secondary);
+}
+
+.principles {
+  display: grid;
+  gap: var(--ds-space-5);
+  margin-top: var(--ds-space-9);
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 640px) {
+  .principles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .about {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: var(--ds-space-10);
+  }
+}

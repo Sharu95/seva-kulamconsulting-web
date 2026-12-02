@@ -1,0 +1,57 @@
+/* Contact: the phone number as a large headline link, then the remaining facts. No form yet. */
+
+.contact {
+  display: grid;
+  gap: var(--ds-space-9);
+  margin-top: var(--ds-space-5);
+}
+
+.contact__phone {
+  display: grid;
+  gap: var(--ds-space-3);
+  justify-self: start;
+  color: var(--ds-color-text-primary);
+  text-decoration: none;
+}
+
+.contact__phone-label {
+  text-transform: uppercase;
+}
+
+.contact__phone-number {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ds-space-5);
+  font-family: var(--ds-font-statement-family);
+  font-size: var(--ds-font-heading-lg-size);
+  font-weight: var(--ds-font-statement-weight);
+  line-height: var(--ds-font-statement-line-height);
+  letter-spacing: var(--ds-font-statement-tracking);
+}
+
+.contact__phone .icon {
+  width: var(--ds-icon-size-xl);
+  height: var(--ds-icon-size-xl);
+  color: var(--ds-color-accent-default);
+  transition: transform var(--ds-motion-spring-smooth-duration) var(--ds-motion-spring-smooth);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .contact__phone:hover {
+    color: var(--ds-color-accent-text);
+  }
+
+  .contact__phone:hover .icon {
+    transform: translateX(var(--ds-motion-distance-md));
+  }
+}
+
+.contact__phone:active {
+  transform: scale(var(--ds-motion-scale-press));
+}
+
+@media (min-width: 960px) {
+  .contact__phone-number {
+    font-size: var(--ds-font-display-size);
+  }
+}
