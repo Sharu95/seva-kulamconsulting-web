@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Personvern – Kulam Consulting</title>
+    <meta name="description" content="Slik behandler Kulam Consulting personopplysninger når du besøker nettsiden eller tar kontakt." />
+    <meta name="theme-color" content="#fcfaf5" />
+    <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="canonical" href="https://sharu95.github.io/seva-kulamconsulting-web/personvern.html" />
+
+    <link rel="preload" href="fonts/manrope-latin-wght.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Temporary theme switch: apply ?theme= or the saved choice before first paint.
+      try {
+        const theme = new URLSearchParams(location.search).get("theme") || localStorage.getItem("kulam-theme");
+        if (theme === "earthy") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="styles/main.css" />
+    <script src="js/header.js" defer></script>
+    <script src="js/theme.js" defer></script>
+  </head>
+  <body>
+    <!-- icons:start -->
+    <svg class="icon-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4M12 17h.01"/></symbol>
+      <symbol id="contrast" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20z" style="fill: currentColor"/></symbol>
+      <symbol id="logo-mark" viewBox="0 0 48 48"><rect width="48" height="48" rx="13" style="fill: var(--ds-color-logo-tile)"/><g style="fill: none; stroke: var(--ds-color-logo-ink); stroke-width: 5.5; stroke-linecap: round; stroke-linejoin: round"><path d="M16 12.5v23"/><path d="M16 27.5 27.5 15.5"/><path d="M23.2 22.6 32 35.5"/></g><circle cx="33.5" cy="11.5" r="3" style="fill: var(--ds-color-logo-spark)"/></symbol>
+    </svg>
+    <!-- icons:end -->
+    <a class="skip-link" href="#innhold">Hopp til innhold</a>
+
+    <header class="site-header">
+      <div class="site-header__bar">
+        <a class="site-header__logo logo" href="./" aria-label="Kulam Consulting, til forsiden">
+          <svg class="logo__mark" aria-hidden="true"><use href="#logo-mark" /></svg>
+          <span class="logo__wordmark" aria-hidden="true">
+            <span class="logo__name">Kulam</span>
+            <span class="logo__descriptor">Consulting</span>
+          </span>
+        </a>
+        <a class="button button--secondary button--sm" href="./">Til forsiden</a>
+      </div>
+    </header>
+
+    <main id="innhold" class="section">
+      <!-- Draft: review before publishing. -->
+      <article class="container prose">
+        <h1 class="t-heading-lg">Personvernerklæring</h1>
+        <p>
+          Denne erklæringen forklarer hvordan Kulam Consulting behandler personopplysninger når du besøker nettsiden
+          eller tar kontakt. Kulam Consulting er et enkeltpersonforetak med org.nr. 938 889 805, eid og drevet av
+          Sarusan Kulam.
+        </p>
+
+        <h2>Behandlingsansvarlig</h2>
+        <p>
+          Sarusan Kulam, innehaver av Kulam Consulting, er behandlingsansvarlig. Spørsmål om personvern kan sendes til
+          <span class="todo-note" data-todo="email"><svg class="icon" aria-hidden="true"><use href="#alert" /></svg>TODO: e-postadresse</span>
+          eller tas på telefon <a class="t-tabular" href="tel:+4791773021">917&nbsp;73&nbsp;021</a>.
+        </p>
+
+        <h2>Når du besøker nettsiden</h2>
+        <p>
+          Nettsiden samler ikke inn personopplysninger. Den bruker ikke informasjonskapsler (cookies) og har ingen sporing
+          eller analyseverktøy. Skrifttyper og bilder lastes fra samme server som nettsiden. Nettsiden er driftet på
+          GitHub Pages, som kan logge tekniske data som IP-adresse for å levere og sikre tjenesten.
+        </p>
+
+        <h2>Når du tar kontakt</h2>
+        <p>
+          Ringer du eller sender en melding, behandler vi opplysningene du gir, som navn, kontaktinformasjon og innholdet
+          i henvendelsen. Vi bruker dem kun til å svare deg og eventuelt gi deg et forslag til oppdrag.
+        </p>
+        <p>
+          Grunnlaget er at du ber oss ta kontakt før en eventuell avtale (personvernforordningen artikkel 6 nr. 1
+          bokstav b) og vår berettigede interesse i å svare på henvendelser (bokstav f).
+        </p>
+
+        <h2>Hvor lenge vi lagrer opplysningene</h2>
+        <p>
+          Vi sletter henvendelser når de er besvart og ikke lenger er nødvendige. Blir du kunde, gjelder egne avtaler og
+          lovpålagte oppbevaringsplikter, for eksempel etter bokføringsloven.
+        </p>
+
+        <h2>Dine rettigheter</h2>
+        <ul>
+          <li>Du kan be om innsyn i opplysningene vi har om deg.</li>
+          <li>Du kan be om at feil rettes, eller at opplysningene slettes.</li>
+          <li>Du kan protestere mot behandlingen eller be om at den begrenses.</li>
+        </ul>
+        <p>
+          Ta kontakt for å bruke rettighetene dine. Mener du at vi behandler opplysningene dine i strid med regelverket,
+          kan du klage til <a href="https://www.datatilsynet.no/">Datatilsynet</a>.
+        </p>
+
+        <p class="t-small">Sist oppdatert: desember 2026.</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__legal">
+          <span>© 2026 Kulam Consulting</span>
+          <span>Enkeltpersonforetak · Sarusan Kulam</span>
+          <span class="t-tabular">Org.nr. 938&nbsp;889&nbsp;805</span>
+          <a class="t-tabular" href="tel:+4791773021">917&nbsp;73&nbsp;021</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Temporary: brand theme comparison. Remove with js/theme.js and styles/components/theme-switch.css. -->
+    <div class="theme-switch" role="group" aria-label="Fargetema (midlertidig)" data-theme-switch>
+      <svg class="icon" aria-hidden="true"><use href="#contrast" /></svg>
+      <button type="button" data-theme-option="premium" aria-pressed="true">Dyp</button>
+      <button type="button" data-theme-option="earthy" aria-pressed="false">Jordnær</button>
+    </div>
+  </body>
+</html>
