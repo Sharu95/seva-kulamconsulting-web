@@ -1,0 +1,13 @@
+{
+  "name": "kulamconsulting-web",
+  "private": true,
+  "type": "module",
+  "description": "Landing site for Kulam Consulting (ENK). Static HTML/CSS.",
+  "scripts": {
+    "tokens": "node scripts/build-tokens.mjs",
+    "palette": "node scripts/derive-palette.mjs",
+    "dev": "python3 scripts/dev_server.py 4321",
+    "icons": "node scripts/inline-icons.mjs",
+    "og": "node scripts/build-og-image.mjs"
+  }
+}
